@@ -1,0 +1,13 @@
+{
+  "name": "bug-plate",
+  "version": "1.0.0",
+  "description": "Build your dinner and see how many bug bits it takes before the FDA can step in",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "poshoDEV",
+  "homepage": "https://perrodevs.github.io/bug-plate/",
+  "repository": "github:Perrodevs/bug-plate",
+  "scripts": { "build": "node scripts/build.js", "test": "node --test test/*.test.js" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
