@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bug Plate: the FDA has a number for that</title>
+<meta name="description" content="Build your dinner and see how many bug bits it takes before the FDA can step in. Real numbers, unreal label.">
+<meta name="theme-color" content="#ffc62e">
+<meta property="og:title" content="Bug Plate">
+<meta property="og:description" content="Build your dinner and see how many bug bits it takes before the FDA can step in.">
+<meta property="og:image" content="https://perrodevs.github.io/bug-plate/preview.png">
+<meta property="og:url" content="https://perrodevs.github.io/bug-plate/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23ffc62e'/><circle cx='16' cy='16' r='12' fill='white' stroke='%231f4fb4' stroke-width='1.6'/><path d='M10 17l5-4 5 4 3-1' fill='none' stroke='%232a1a12' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+<style>/*STYLES*/</style>
+</head>
+<body class="empty">
+<header>
+  <h1>Bug Plate</h1>
+  <p>Build your dinner. See how many bug bits it takes before the FDA can step in.</p>
+</header>
+<main>
+  <section id="menu" aria-label="Food">
+    <div id="dinners"></div>
+    <div id="foods"></div>
+  </section>
+  <section id="table" aria-label="Your plate">
+    <canvas id="plate" role="img" aria-label="Your plate, seen from above"></canvas>
+    <p id="hello">What’s for dinner?</p>
+    <p id="score"><b id="count">0</b><span id="remark"></span></p>
+    <div id="tools"><button id="clear" type="button">Clear the plate</button><button id="sound" type="button" aria-pressed="true">Sound on</button><small>Bugs are drawn much larger than life. Push them around.</small></div>
+  </section>
+  <aside>
+    <div id="label">
+      <h2>Bug Facts</h2>
+      <p id="many"></p>
+      <p class="line"><b>Serving size</b><b id="size"></b></p>
+      <p class="amount">Amount at FDA action levels*</p>
+      <p class="line big"><b>Bug bits</b><b id="total"></b></p>
+      <ul id="rows"></ul>
+      <ul id="kinds"></ul>
+      <p class="note">* The FDA can act on a food once it averages this many. These levels are not averages: <b>real averages are much lower, and at these levels the FDA sees no inherent hazard to health.</b></p>
+    </div>
+    <div id="share"><button id="save" type="button">Save the picture</button><button id="link" type="button">Copy the link</button></div>
+  </aside>
+</main>
+<details>
+  <summary>Where do these numbers come from?</summary>
+  <p>From the <a href="https://www.fda.gov/food/current-good-manufacturing-practices-cgmps-food-and-dietary-supplements/food-defect-levels-handbook">Food Defect Levels Handbook</a>, where the FDA lists how many natural or unavoidable defects a food can average before the agency may act. It says it isn’t practical to grow, harvest and process food that’s totally free of them.</p>
+  <p>The handbook gives a level per 100 grams, or per 10, or per 500. Bug Plate scales it to the serving you’d actually eat and rounds to a whole bug. Some foods have more than one test, and this page uses the insect one. The levels aren’t permission to get close to them: the FDA can act on dirty conditions even below the level.</p>
+  <div class="scroll"><table><thead><tr><th>FDA product</th><th>The FDA can act at an average of</th><th>One serving here</th><th>Bits</th></tr></thead><tbody id="sources"></tbody></table></div>
+  <p>Bug Plate is a parody. It isn’t made or approved by the FDA. It’s by <a href="https://github.com/Perrodevs/bug-plate">poshoDEV</a>, it’s free, and it doesn’t collect anything.</p>
+</details>
+<div id="toast" role="status"></div>
+<noscript>Bug Plate needs JavaScript to serve dinner.</noscript>
+<script>/*SCRIPT*/</script>
+</body>
+</html>
